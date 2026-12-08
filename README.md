@@ -42,3 +42,11 @@ The project concludes that machine-learning methods can identify factors associa
 The presentation also identifies retraining as a strength: the model can be updated as new data becomes available. It identifies additional data as necessary to improve accuracy.
 
 No specific final R-squared or MSE value is stated uniformly across the supplied presentation and code; therefore, this README does not add one that is not explicitly preserved in both sources.
+
+## Running Locally
+
+1. Install dependencies: `python -m pip install -r requirements.txt`
+2. From this directory, verify the available data: `python prepare_data.py`
+3. Open `CODES AND DATASETS/AIRBNB_FINAL.ipynb` for cleaning, inference, and prediction.
+
+`CODES AND DATASETS/full_data.csv` is not part of the repository. `Booking.ipynb` contains the collection and merge workflow, and it must be restored or regenerated before cells that read `full_data.csv` can run. The existing Airbnb and Booking CSV files are sufficient for the separate modeling and auxiliary-location work documented in the project.
